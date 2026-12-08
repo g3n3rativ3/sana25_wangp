@@ -1,0 +1,4 @@
+{
+    "num_inference_steps": 8,
+    "help": "Official few-step setting: 8 steps, no guidance."
+}

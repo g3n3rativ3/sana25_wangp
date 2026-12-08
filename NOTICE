@@ -1,0 +1,18 @@
+SANA-Video 2.5 plugin for WanGP
+
+This plugin contains code ported from NVlabs/Sana (https://github.com/NVlabs/Sana, commit f348d414):
+  - diffusion/model/nets/sana_video2.py, sana_video2_blocks.py, sana_video25.py, sana_blocks.py (model architecture)
+  - diffusion/scheduler/sana_video25_sampler.py (samplers)
+  - diffusion/model/qwen/qwen3_vl_text.py (text features)
+  - diffusion/utils/av_prompt.py (prompt format and rewrite instructions)
+Copyright 2024-2026 NVIDIA CORPORATION & AFFILIATES, licensed under the Apache License, Version 2.0
+(http://www.apache.org/licenses/LICENSE-2.0). The code was modified for WanGP (layer grouping for MMGP streaming,
+progress callback, interruption, optional first-frame conditioning).
+
+Model weights are not included; they are downloaded at run time from their original locations:
+  - Efficient-Large-Model/SANA-Video_2.5 (Apache-2.0 model card). The few-step model, distilled from MiniMax-H3, and the
+    MiniMax-H3 audio VAE are also subject to the MiniMax H3 Community License
+    (https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE).
+  - Qwen3-VL-4B-Instruct (Apache-2.0), LTX 2.3 video VAE (LTX-2 license), through WanGP's shared copies.
+
+The VAE, text-encoder and memory-management code used at run time belongs to WanGP and is not part of this plugin.

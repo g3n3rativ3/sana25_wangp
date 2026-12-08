@@ -1,0 +1,17 @@
+{
+    "model": {
+        "name": "SANA-Video 2.5 16.9B",
+        "architecture": "sana_video_25",
+        "description": "NVIDIA SANA-Video 2.5: hybrid linear-attention text-to-video model that generates 1344x768 video with synchronized 32 kHz stereo sound (speech, effects, music), 5 to 15 s at 24 FPS. Base model: 30 steps with guidance. Optional experimental start image.",
+        "URLs": [
+            "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/resolve/main/checkpoints/SANA_Video_2.5.safetensors|sana_video_25"
+        ]
+    },
+    "prompt": "integrated_multimodal_description: [Shot 1] Live-action, cinematic, a medium shot at golden hour frames an old lighthouse keeper with a white beard, a navy wool sweater and a weathered cap, standing on a wet stone pier as waves crash behind him. He raises a brass lantern, looks out to sea and, with a low, gravelly voice (S1), says: <d>[English] The storm is coming in tonight.</d> Seagulls wheel overhead while the camera slowly pushes in toward his face.\n\noverall_soundscape: Heavy waves break against the pier, wind gusts whistle past the lantern, and seagulls call in the distance.\n\nnon_diegetic_music: A low, slow string drone that swells softly at the end.",
+    "resolution": "1344x768",
+    "video_length": 121,
+    "num_inference_steps": 30,
+    "guidance_scale": 6.0,
+    "audio_guidance_scale": 7.0,
+    "flow_shift": 12.0
+}

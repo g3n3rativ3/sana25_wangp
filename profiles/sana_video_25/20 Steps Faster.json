@@ -1,0 +1,4 @@
+{
+    "num_inference_steps": 20,
+    "help": "A faster draft with the official guidance; a little less detail."
+}

@@ -1,0 +1,17 @@
+{
+  "name": "SANA-Video 2.5",
+  "version": "1.2.0",
+  "description": "Adds NVIDIA SANA-Video 2.5 (base 30 steps and few-step 8/4 steps): text-to-video with synchronized stereo audio, 1344x768, 5-15 s. Weights are downloaded on the first generation into WanGP's checkpoints folder.",
+  "author": "Community port (SANA-Video by NVIDIA, Apache-2.0)",
+  "type": "model",
+  "model_handlers": [
+    ".models.sana_video25.sana25_handler"
+  ],
+  "defaults": "./defaults",
+  "profiles": "./profiles",
+  "info_card": {
+    "tagline": "Video With Sound in One Pass",
+    "description": "NVIDIA SANA-Video 2.5 generates video and synchronized 32 kHz stereo audio (speech in English or Chinese, sound effects, music) from a structured text prompt. Two models: the 30-step base model and the 8/4-step few-step model.",
+    "details": "16.9B parameters (34 GB in BF16, about 17 GB with INT8 quantization). Text encoder, LTX video VAE and MiniMax-H3 audio VAE are shared with other WanGP models. Start image support is experimental; reference images are not supported by the released weights."
+  }
+}

@@ -1,0 +1,4 @@
+{
+    "num_inference_steps": 4,
+    "help": "Half the steps of the official setting (every other noise level of the 8-step grid): about twice as fast, slightly less detail."
+}

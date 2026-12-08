@@ -1,0 +1,12 @@
+{
+    "num_inference_steps": 30,
+    "guidance_scale": 6.0,
+    "audio_guidance_scale": 7.0,
+    "flow_shift": 12.0,
+    "custom_settings": {
+        "sana25_cfg_high_noise": 3.0,
+        "sana25_cfg_rescale": 0.7,
+        "sana25_eta": 0.6
+    },
+    "help": "Official base sampler: 30 stochastic steps (eta 0.6), video CFG 3 then 6 with rescale 0.7, audio CFG 7, video flow shift 12."
+}

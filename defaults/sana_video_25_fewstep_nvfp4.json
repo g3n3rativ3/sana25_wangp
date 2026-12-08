@@ -1,0 +1,16 @@
+{
+    "model": {
+        "name": "SANA-Video 2.5 16.9B Few-Step NVFP4",
+        "architecture": "sana_video_25_fewstep",
+        "description": "Community NVFP4 (W4A4) export of the SANA-Video 2.5 few-step model by BuildmindAI: 10 GB instead of 34 GB. 8 or 4 steps without guidance, 1344x768 video with synchronized stereo sound. FP4 tensor cores (RTX 50xx) make it fast; other GPUs run it through WanGP's NVFP4 fallback kernels.",
+        "URLs": [
+            "https://huggingface.co/BuildmindAI/SANA-Video-2.5-FewStep-NVFP4/resolve/main/SANA-Video-2.5-FewStep-NVFP4.safetensors|sana_video_25"
+        ],
+        "auto_quantize": false
+    },
+    "prompt": "integrated_multimodal_description: [Shot 1] Live-action, cinematic, a medium shot at golden hour frames an old lighthouse keeper with a white beard, a navy wool sweater and a weathered cap, standing on a wet stone pier as waves crash behind him. He raises a brass lantern, looks out to sea and, with a low, gravelly voice (S1), says: <d>[English] The storm is coming in tonight.</d> Seagulls wheel overhead while the camera slowly pushes in toward his face.\n\noverall_soundscape: Heavy waves break against the pier, wind gusts whistle past the lantern, and seagulls call in the distance.\n\nnon_diegetic_music: A low, slow string drone that swells softly at the end.",
+    "resolution": "1344x768",
+    "video_length": 121,
+    "num_inference_steps": 8,
+    "guidance_scale": 1.0
+}
